@@ -10,36 +10,36 @@
   <link rel="icon" type="image/png" href="logo.png" />
   <link rel="apple-touch-icon" href="logo.png" />
 
-  <!-- Google Fonts matching the condensed chunky display & clean geometric UI typography -->
+  <!-- Google Fonts matching bold display serif & clean modern sans-serif typography -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Lilita+One&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Bree+Serif&family=Lato:wght@400;700;900&display=swap" rel="stylesheet" />
 
   <style>
     /* ==========================================================================
        1. CSS VARIABLES & RESET
        ========================================================================== */
     :root {
-      --bg-cream: #FBF6EE;
-      --bg-cream-alt: #F3EBDD;
-      --hero-green: #3A9B47;
-      --hero-orange: #EC5325;
-      --nav-dark: #1C1C1C;
-      --nav-active: #E67D56;
-      --cta-orange: #EB5428;
-      --cta-orange-hover: #D44318;
-      --card-terracotta: #E67D56;
-      --card-green: #67A863;
-      --text-black: #111111;
-      --text-dark: #222222;
-      --text-muted: #555049;
-      --text-white: #FFFFFF;
-      --border-soft: rgba(17, 17, 17, 0.1);
-      --shadow-nav: 0 10px 26px rgba(0, 0, 0, 0.22);
-      --shadow-card: 0 10px 24px rgba(17, 17, 17, 0.08);
-      --shadow-plate: 0 18px 36px rgba(0, 0, 0, 0.28);
-      --font-display: 'Lilita One', Impact, 'Arial Narrow Bold', sans-serif;
-      --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+      --bg-cream: #F5E6BB;
+      --bg-cream-alt: #EAD7A2;
+      --hero-green: #07563D;
+      --hero-orange: #E96B28;
+      --nav-dark: #542B20;
+      --nav-active: #E9B51C;
+      --cta-orange: #D71935;
+      --cta-orange-hover: #E96B28;
+      --card-terracotta: #E96B28;
+      --card-green: #07563D;
+      --text-black: #542B20;
+      --text-dark: #542B20;
+      --text-muted: #542B20;
+      --text-white: #F5E6BB;
+      --border-soft: rgba(84, 43, 32, 0.16);
+      --shadow-nav: 0 10px 26px rgba(84, 43, 32, 0.25);
+      --shadow-card: 0 10px 24px rgba(84, 43, 32, 0.1);
+      --shadow-plate: 0 18px 36px rgba(84, 43, 32, 0.28);
+      --font-display: 'Bree Serif', 'Cooper Black', Georgia, serif;
+      --font-sans: 'Lato', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
       --container-max: 960px;
       --transition-fast: 0.2s cubic-bezier(0.22, 1, 0.36, 1);
     }
@@ -144,7 +144,7 @@
     .nav-link {
       color: var(--text-white);
       font-size: 1.05rem;
-      font-weight: 500;
+      font-weight: 700;
       letter-spacing: 0.01em;
       transition: color var(--transition-fast);
       position: relative;
@@ -157,7 +157,7 @@
 
     .nav-link.active {
       color: var(--nav-active);
-      font-weight: 700;
+      font-weight: 900;
     }
 
     .nav-actions {
@@ -188,10 +188,10 @@
     }
 
     .cart-badge {
-      background-color: var(--text-black);
-      color: var(--text-white);
+      background-color: var(--nav-dark);
+      color: var(--bg-cream);
       font-size: 0.75rem;
-      font-weight: 800;
+      font-weight: 900;
       min-width: 20px;
       height: 20px;
       border-radius: 999px;
@@ -241,7 +241,7 @@
       display: block;
       padding: 8px 4px;
       font-size: 1.05rem;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      border-bottom: 1px solid rgba(245, 230, 187, 0.14);
     }
 
     .mobile-drawer li:last-child .nav-link {
@@ -305,7 +305,7 @@
       font-family: var(--font-display);
       font-size: clamp(4.1rem, 8.2vw, 6.2rem);
       line-height: 0.88;
-      color: var(--text-black);
+      color: var(--bg-cream);
       text-transform: uppercase;
       letter-spacing: -0.01em;
       margin-bottom: 14px;
@@ -316,9 +316,10 @@
     }
 
     .hero-subtitle {
+      font-family: var(--font-sans);
       font-size: clamp(0.95rem, 1.5vw, 1.15rem);
       font-weight: 700;
-      color: var(--text-black);
+      color: var(--bg-cream);
       letter-spacing: -0.01em;
     }
 
@@ -337,7 +338,7 @@
       border-radius: 50%;
       overflow: hidden;
       box-shadow: var(--shadow-plate);
-      background-color: #7E2E1C;
+      background-color: var(--nav-dark);
       position: relative;
     }
 
@@ -432,7 +433,7 @@
       padding: 8px 22px;
       cursor: pointer;
       transition: background-color var(--transition-fast), transform var(--transition-fast);
-      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.14);
+      box-shadow: 0 4px 10px rgba(84, 43, 32, 0.16);
     }
 
     .btn-card-order:hover {
@@ -469,7 +470,7 @@
       border-radius: 16px;
       overflow: hidden;
       margin-bottom: 12px;
-      background-color: #E8DEC8;
+      background-color: var(--bg-cream-alt);
     }
 
     .highlight-thumb img {
@@ -494,10 +495,11 @@
     }
 
     .highlight-desc {
+      font-family: var(--font-sans);
       font-size: 0.85rem;
       line-height: 1.38;
       color: var(--text-dark);
-      font-weight: 500;
+      font-weight: 400;
       max-width: 240px;
       margin: 0 auto;
     }
@@ -506,15 +508,9 @@
        5. INNER PAGES (MENU, ABOUT, CONTACT) — CONSISTENT BRAND SYSTEM
        ========================================================================== */
     .subpage-banner {
-      background: linear-gradient(
-        107deg,
-        var(--hero-green) 0%,
-        var(--hero-green) 58%,
-        var(--hero-orange) 58.1%,
-        var(--hero-orange) 100%
-      );
+      background: linear-gradient(90deg, #07563D 0%, #E9B51C 48%, #E96B28 72%, #D71935 100%);
       padding: 104px 0 42px;
-      color: var(--text-black);
+      color: var(--bg-cream);
     }
 
     .subpage-title {
@@ -523,12 +519,15 @@
       line-height: 0.95;
       text-transform: uppercase;
       margin-bottom: 8px;
+      color: var(--bg-cream);
     }
 
     .subpage-lead {
+      font-family: var(--font-sans);
       font-size: 1.05rem;
       font-weight: 700;
       max-width: 560px;
+      color: var(--bg-cream);
     }
 
     .subpage-body {
@@ -576,7 +575,8 @@
       padding: 9px 16px;
       border-radius: 999px;
       border: 2px solid var(--border-soft);
-      background-color: var(--text-white);
+      background-color: var(--bg-cream);
+      color: var(--text-black);
       font-size: 0.92rem;
       min-width: 230px;
       outline: none;
@@ -593,7 +593,7 @@
     }
 
     .menu-card {
-      background-color: var(--text-white);
+      background-color: var(--bg-cream);
       border-radius: 20px;
       overflow: hidden;
       box-shadow: var(--shadow-card);
@@ -648,10 +648,11 @@
       font-family: var(--font-display);
       font-size: 1.35rem;
       text-transform: uppercase;
+      color: var(--text-black);
     }
 
     .menu-card-price {
-      font-weight: 800;
+      font-weight: 900;
       color: var(--cta-orange);
       font-size: 1.05rem;
     }
@@ -684,7 +685,7 @@
       width: 100%;
       aspect-ratio: 16 / 10;
       object-fit: cover;
-      background-color: #111;
+      background-color: var(--nav-dark);
     }
 
     .video-caption {
@@ -713,11 +714,13 @@
       font-size: 1.45rem;
       text-transform: uppercase;
       margin-bottom: 8px;
+      color: var(--text-white);
     }
 
     .pillar-box p {
       font-size: 0.9rem;
       line-height: 1.45;
+      color: var(--text-white);
     }
 
     /* Contact Page Layout */
@@ -728,7 +731,7 @@
     }
 
     .contact-form-card, .contact-info-card {
-      background-color: var(--text-white);
+      background-color: var(--bg-cream);
       border-radius: 22px;
       padding: 26px;
       box-shadow: var(--shadow-card);
@@ -744,6 +747,7 @@
       font-weight: 700;
       font-size: 0.9rem;
       margin-bottom: 6px;
+      color: var(--text-black);
     }
 
     .form-control {
@@ -752,26 +756,27 @@
       border-radius: 12px;
       border: 2px solid var(--border-soft);
       font-size: 0.95rem;
-      background-color: var(--bg-cream);
+      background-color: var(--bg-cream-alt);
+      color: var(--text-black);
       transition: border-color var(--transition-fast);
     }
 
     .form-control:focus {
       outline: none;
       border-color: var(--hero-green);
-      background-color: var(--text-white);
+      background-color: var(--bg-cream);
     }
 
     .form-error {
-      color: #C8281E;
+      color: var(--cta-orange);
       font-size: 0.8rem;
-      font-weight: 600;
+      font-weight: 700;
       margin-top: 4px;
       display: none;
     }
 
     .form-group.has-error .form-control {
-      border-color: #C8281E;
+      border-color: var(--cta-orange);
     }
 
     .form-group.has-error .form-error {
@@ -783,15 +788,15 @@
       padding: 12px 14px;
       border-radius: 12px;
       font-size: 0.9rem;
-      font-weight: 600;
+      font-weight: 700;
       display: none;
     }
 
     .form-status.success {
       display: block;
-      background-color: rgba(58, 155, 71, 0.14);
-      color: #1F6829;
-      border: 1px solid rgba(58, 155, 71, 0.35);
+      background-color: rgba(7, 86, 61, 0.14);
+      color: var(--hero-green);
+      border: 1px solid rgba(7, 86, 61, 0.35);
     }
 
     /* ==========================================================================
@@ -800,7 +805,7 @@
     .drawer-backdrop {
       position: fixed;
       inset: 0;
-      background-color: rgba(17, 17, 17, 0.55);
+      background-color: rgba(84, 43, 32, 0.55);
       z-index: 1200;
       opacity: 0;
       pointer-events: none;
@@ -825,7 +830,7 @@
       transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1);
       display: flex;
       flex-direction: column;
-      box-shadow: -10px 0 30px rgba(0, 0, 0, 0.2);
+      box-shadow: -10px 0 30px rgba(84, 43, 32, 0.22);
     }
 
     .order-drawer.open {
@@ -846,10 +851,11 @@
       font-size: 1.5rem;
       text-transform: uppercase;
       letter-spacing: 0.02em;
+      color: var(--text-white);
     }
 
     .btn-close-drawer {
-      background: rgba(255, 255, 255, 0.12);
+      background: rgba(245, 230, 187, 0.14);
       border: none;
       color: var(--text-white);
       width: 34px;
@@ -869,7 +875,7 @@
       display: flex;
       align-items: center;
       gap: 12px;
-      background-color: var(--text-white);
+      background-color: var(--bg-cream-alt);
       padding: 10px 12px;
       border-radius: 14px;
       margin-bottom: 10px;
@@ -891,6 +897,7 @@
       font-family: var(--font-display);
       font-size: 1.05rem;
       text-transform: uppercase;
+      color: var(--text-black);
     }
 
     .cart-item-price {
@@ -911,13 +918,14 @@
       border-radius: 50%;
       border: 1px solid var(--border-soft);
       background-color: var(--bg-cream);
-      font-weight: 800;
+      color: var(--text-black);
+      font-weight: 900;
       cursor: pointer;
     }
 
     .drawer-footer {
       padding: 16px 20px 20px;
-      background-color: var(--text-white);
+      background-color: var(--bg-cream);
       border-top: 1px solid var(--border-soft);
     }
 
@@ -927,6 +935,7 @@
       font-weight: 700;
       margin-bottom: 12px;
       font-size: 1.05rem;
+      color: var(--text-black);
     }
 
     .frontend-note {
@@ -946,7 +955,7 @@
       padding: 10px 20px;
       border-radius: 999px;
       font-size: 0.9rem;
-      font-weight: 600;
+      font-weight: 700;
       box-shadow: var(--shadow-nav);
       z-index: 1400;
       transition: transform 0.25s ease;
@@ -962,7 +971,7 @@
        ========================================================================== */
     .site-footer {
       background-color: var(--nav-dark);
-      color: rgba(255, 255, 255, 0.84);
+      color: var(--text-white);
       padding: 28px 0 20px;
       margin-top: auto;
     }
@@ -974,7 +983,7 @@
       justify-content: space-between;
       gap: 16px;
       padding-bottom: 18px;
-      border-bottom: 1px solid rgba(255, 255, 255, 0.12);
+      border-bottom: 1px solid rgba(245, 230, 187, 0.16);
     }
 
     .footer-brand {
@@ -1002,6 +1011,7 @@
       flex-wrap: wrap;
       gap: 20px;
       font-size: 0.9rem;
+      font-weight: 700;
     }
 
     .footer-nav a:hover {
@@ -1016,18 +1026,18 @@
       justify-content: space-between;
       gap: 10px;
       font-size: 0.82rem;
-      color: rgba(255, 255, 255, 0.65);
+      color: var(--bg-cream-alt);
     }
 
     .developer-credit {
-      color: rgba(255, 255, 255, 0.78);
-      font-weight: 500;
+      color: var(--nav-active);
+      font-weight: 700;
       letter-spacing: 0.01em;
       transition: color var(--transition-fast);
     }
 
     .developer-credit:hover {
-      color: var(--nav-active);
+      color: var(--text-white);
       text-decoration: underline;
     }
 
